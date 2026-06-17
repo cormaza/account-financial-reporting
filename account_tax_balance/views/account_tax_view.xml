@@ -65,7 +65,7 @@
                 <field name="name" />
                 <field name="description" string="Short Name" />
                 <field name="type_tax_use" />
-                <group expand="0" string="Group By">
+                <group>
                     <filter
                         name="tax_group"
                         string="Tax Group"
