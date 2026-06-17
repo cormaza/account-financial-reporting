@@ -1,0 +1,4 @@
+---Models in module 'account_financial_report'---
+---Fields in module 'account_financial_report'---
+---XML records in module 'account_financial_report'---
+DEL ir.model.constraint: account_financial_report.constraint_account_age_report_configuration_line_unique_name_config_combination
