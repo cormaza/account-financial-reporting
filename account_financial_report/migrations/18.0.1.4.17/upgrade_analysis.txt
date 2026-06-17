@@ -1,0 +1,7 @@
+---Models in module 'account_financial_report'---
+---Fields in module 'account_financial_report'---
+account_financial_report / account.group            / account_ids (one2many)        : not stored anymore
+account_financial_report / account.group            / account_ids (one2many)        : now a function
+account_financial_report / account.group            / compute_account_ids (many2many): not stored anymore
+account_financial_report / account.group            / compute_account_ids (many2many): table is now 'False' ('account_account_account_group_rel')
+---XML records in module 'account_financial_report'---

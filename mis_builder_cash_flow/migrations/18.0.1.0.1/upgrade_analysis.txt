@@ -1,0 +1,5 @@
+---Models in module 'mis_builder_cash_flow'---
+---Fields in module 'mis_builder_cash_flow'---
+---XML records in module 'mis_builder_cash_flow'---
+NEW ir.rule: mis_builder_cash_flow.mis_cash_flow_company_rule
+NEW ir.rule: mis_builder_cash_flow.mis_cash_flow_forecast_line_company_rule

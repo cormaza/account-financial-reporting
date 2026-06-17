@@ -1,0 +1,7 @@
+---Models in module 'mis_template_financial_report'---
+---Fields in module 'mis_template_financial_report'---
+---XML records in module 'mis_template_financial_report'---
+NEW mis.report.kpi: mis_template_financial_report.kpi_current_unallocated
+NEW mis.report.kpi: mis_template_financial_report.kpi_equity
+NEW mis.report.kpi: mis_template_financial_report.kpi_previous_unallocated
+NEW mis.report.kpi: mis_template_financial_report.kpi_unallocated_total

@@ -1,0 +1,4 @@
+---Models in module 'partner_statement'---
+new model report.p_s.report_statement_common_xlsx [abstract]
+---Fields in module 'partner_statement'---
+---XML records in module 'partner_statement'---
